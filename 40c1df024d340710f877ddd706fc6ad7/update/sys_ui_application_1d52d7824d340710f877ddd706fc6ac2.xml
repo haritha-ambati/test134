@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <hint/>
+        <name>team</name>
+        <order/>
+        <roles>x_snc_test.team_user</roles>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>maint</sys_created_by>
+        <sys_created_on>2026-05-13 16:26:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1d52d7824d340710f877ddd706fc6ac2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>team</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="test" source="x_snc_test">40c1df024d340710f877ddd706fc6ad7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="test">40c1df024d340710f877ddd706fc6ad7</sys_scope>
+        <sys_update_name>sys_ui_application_1d52d7824d340710f877ddd706fc6ac2</sys_update_name>
+        <sys_updated_by>maint</sys_updated_by>
+        <sys_updated_on>2026-05-13 16:26:12</sys_updated_on>
+    </sys_ui_application>
+</record_update>

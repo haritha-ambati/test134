@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="one_api_feature_provider">
+    <one_api_feature_provider action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <feature display_value="bdc8291343b0121099674896cab8f2cf">d1621f824d340710f877ddd706fc6aaf</feature>
+        <feature_service display_value="OneExtendGenericProvider">5233278353111110c271ddeeff7b129b</feature_service>
+        <feature_service_factory><![CDATA[(function() { return new global.OneExtendGenericProvider(); })()]]></feature_service_factory>
+        <name>Table summary provider provider</name>
+        <short_description>Auto Generated </short_description>
+        <sys_class_name>one_api_feature_provider</sys_class_name>
+        <sys_created_by>maint</sys_created_by>
+        <sys_created_on>2026-05-13 16:26:28</sys_created_on>
+        <sys_id>d1621f824d340710f877ddd706fc6ab1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table summary provider provider</sys_name>
+        <sys_package display_value="test" source="x_snc_test">40c1df024d340710f877ddd706fc6ad7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="test">40c1df024d340710f877ddd706fc6ad7</sys_scope>
+        <sys_update_name>one_api_feature_provider_d1621f824d340710f877ddd706fc6ab1</sys_update_name>
+        <sys_updated_by>maint</sys_updated_by>
+        <sys_updated_on>2026-05-13 16:26:28</sys_updated_on>
+        <type>FDIH Subflow</type>
+        <type_document display_value="Now LLM Integration">936e514a53b3b110f028ddeeff7b128c</type_document>
+    </one_api_feature_provider>
+</record_update>
